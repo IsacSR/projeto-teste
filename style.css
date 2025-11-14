@@ -1,0 +1,50 @@
+h1 {
+    color: rgb(68, 0, 255);
+    text-align: center;
+    letter-spacing: 1px;
+   
+}
+/* Estiliza o título */
+h3 {
+  color: #005A9C; /* Um tom de azul escuro */
+  border-bottom: 2px solid #f0f0f0; /* Uma linha sutil embaixo */
+  padding-bottom: 5px; /* Espacinho entre o texto e a linha */
+}
+
+/* Estiliza TODOS os itens da lista */
+li {
+  font-family: Arial, sans-serif; /* Muda a fonte */
+  color: #333; /* Cor do texto mais suave que o preto puro */
+  margin-bottom: 8px; /* Adiciona um espaço abaixo de cada item */
+}
+/* INTERAÇÃO: 
+  Muda o fundo de QUALQUER item da lista quando o mouse passar por cima 
+*/
+li:hover {
+  background-color: #f4f4f4; /* Um cinza bem claro */
+  cursor: pointer; /* O mouse vira uma "mãozinha" */
+}
+.custo-total {
+    color: #006400;
+    background-color:#e8f5e9;
+    font-weight: bold;
+}
+.etanol,
+.tempo,
+.pedagio,
+.dist {
+    color:#106FF9;
+    background-color: azure;
+    font-weight: bold;
+}
+.container-centralizado {
+  text-align: center;
+  
+}
+body {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #e6ded3;
+  padding: 0 20px 20px 20px;
+  border: 5px solid black;
+}
